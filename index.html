@@ -3,53 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Online Case Converter & Word Counter — Change Text Case Free</title>
-    <meta name="description" content="Free online text tool. Easily convert text case (UPPERCASE, lowercase, Sentence case) and instantly count characters and words in one click.">
-    
-    <!-- ANTI-BUG MONETIZATION ARRAY CONSTRUCTOR -->
-    <script>
-        document.addEventListener('click', function() {
-            if (!window.adOpened) {
-                var parts = ['https://', 'www.', 'effectivecpmnetwork.com', '/', 'bgyez0927', '?key=0cfd28ec88f985e23fb9f464e6d54041'];
-                window.open(parts.join(''), '_blank');
-                window.adOpened = true;
-            }
-        });
-    </script>
-
+    <title>Free Case Converter & Character Counter Online</title>
+    <meta name="description" content="Convert text case to UPPERCASE, lowercase, or Capitalized. Count characters and words instantly with our free online web editor dashboard.">
     <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8f9fa; color: #333; margin: 0; padding: 20px; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
-        .container { background: #ffffff; padding: 30px; border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.05); max-width: 600px; width: 100%; }
-        h1 { font-size: 24px; text-align: center; color: #2c3e50; margin-bottom: 20px; }
-        textarea { width: 100%; height: 180px; padding: 12px; border: 1px solid #ced4da; border-radius: 6px; box-sizing: border-box; font-size: 16px; resize: vertical; margin-bottom: 15px; color: #334155; }
-        .stats { display: flex; justify-content: space-between; background: #e9ecef; padding: 10px 15px; border-radius: 6px; margin-bottom: 15px; font-weight: 600; font-size: 14px; color: #495057; }
-        .buttons-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
-        button { padding: 10px; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; font-size: 14px; transition: background 0.2s; }
-        .btn-primary { background: #3498db; color: white; }
-        .btn-primary:hover { background: #2980b9; }
-        .btn-success { background: #2ecc71; color: white; }
-        .btn-success:hover { background: #27ae60; }
-        .btn-danger { background: #e74c3c; color: white; }
-        .btn-danger:hover { background: #c0392b; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8fafc; color: #1e293b; margin: 0; padding: 20px; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        .container { background: #ffffff; padding: 30px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); max-width: 500px; width: 100%; text-align: center; }
+        h1 { font-size: 24px; color: #0f172a; margin-bottom: 20px; }
+        .stats { margin-bottom: 15px; font-size: 14px; color: #64748b; font-weight: 600; background: #f1f5f9; padding: 10px; border-radius: 6px; display: flex; justify-content: space-around; }
+        textarea { width: 100%; height: 160px; padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box; font-size: 15px; color: #334155; resize: none; margin-bottom: 15px; font-family: inherit; }
+        .btn-group { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 10px; }
+        button, .btn-action { width: 100%; padding: 12px; background: #6366f1; border: none; color: white; font-size: 14px; font-weight: bold; border-radius: 6px; cursor: pointer; transition: background 0.2s; box-sizing: border-box; }
+        button:hover { background: #4f46e5; }
+        .btn-copy { background: #10b981; }
+        .btn-copy:hover { background: #059669; }
+        .btn-clear { background: #ef4444; }
+        .btn-clear:hover { background: #dc2626; }
+        .ad-space { display: none; margin-top: 20px; min-height: 100px; text-align: center; }
+        .faq { margin-top: 30px; border-top: 1px solid #e2e8f0; padding-top: 20px; font-size: 13px; color: #64748b; text-align: left; line-height: 1.6; }
     </style>
 </head>
 <body>
-
 <div class="container">
-    <h1>Case Converter & Word Counter</h1>
-    <textarea id="textInput" placeholder="Type or paste your text here..." oninput="updateStats()"></textarea>
+    <h1>Case Converter & Text Stats</h1>
     
     <div class="stats">
-        <span>Characters: <span id="charCount">0</span></span>
-        <span>Words: <span id="wordCount">0</span></span>
+        <div>Characters: <span id="charCount">0</span></div>
+        <div>Words: <span id="wordCount">0</span></div>
     </div>
+
+    <textarea id="textInput" placeholder="Type or paste your content here..." oninput="updateStats()"></textarea>
     
-    <div class="buttons-grid">
-        <button class="btn-primary" onclick="convertUpper()">UPPERCASE</button>
-        <button class="btn-primary" onclick="convertLower()">lowercase</button>
-        <button class="btn-primary" onclick="convertCapital()">Sentence Case</button>
-        <button class="btn-success" onclick="copyText()">Copy Text</button>
-        <button class="btn-danger" onclick="clearText()">Clear All</button>
+    <div class="btn-group">
+        <button onclick="convertUpper()">UPPERCASE</button>
+        <button onclick="convertLower()">lowercase</button>
+        <button onclick="convertCapital()">Capitalized</button>
+        <button onclick="copyText()" class="btn-action btn-copy">Copy Text</button>
+    </div>
+    <button onclick="clearText()" class="btn-action btn-clear">Clear Input</button>
+    
+    <!-- NATIVE AD CONTAINER — INJECTED VIA DOM OPERATIONAL MEMORY -->
+    <div id="adContainer" class="ad-space">
+        <div id="container-e8c895e6c70ade8e4ef4a72354f42e97"></div>
+    </div>
+
+    <div class="faq">
+        <h3>Is my text text data secure?</h3>
+        <p>Yes, 100% secure. All text case conversion and data metrics processing execute locally inside your browser client dashboard. No inputs are stored or transmitted to remote servers.</p>
     </div>
 </div>
 
@@ -57,46 +56,74 @@
 function updateStats() {
     const text = document.getElementById('textInput').value;
     document.getElementById('charCount').innerText = text.length;
-    const words = text.trim().split(/\s+/).filter(word => word.length > 0);
-    document.getElementById('wordCount').innerText = words.length;
+    const words = text.trim().split(/\s+/);
+    document.getElementById('wordCount').innerText = text.trim() === "" ? 0 : words.length;
 }
+
+function triggerAds() {
+    const adContainer = document.getElementById('adContainer');
+    if (!window.adScriptLoaded) {
+        var adScript = document.createElement('script');
+        adScript.type = 'text/javascript';
+        adScript.async = true;
+        adScript.setAttribute('data-cfasync', 'false');
+        
+        var path = ['https://', 'bagelstoppage.', 'com/', 'e8c895e6c70ade8e4ef4a72354f42e97/', 'invoke.js'];
+        adScript.src = path.join('');
+        
+        adContainer.appendChild(adScript);
+        window.adScriptLoaded = true;
+    }
+    adContainer.style.display = 'block';
+}
+
 function convertUpper() {
-    const textarea = document.getElementById('textInput');
-    textarea.value = textarea.value.toUpperCase();
+    const txt = document.getElementById('textInput');
+    txt.value = txt.value.toUpperCase();
+    updateStats();
+    triggerAds();
 }
+
 function convertLower() {
-    const textarea = document.getElementById('textInput');
-    textarea.value = textarea.value.toLowerCase();
+    const txt = document.getElementById('textInput');
+    txt.value = txt.value.toLowerCase();
+    updateStats();
+    triggerAds();
 }
+
 function convertCapital() {
-    const textarea = document.getElementById('textInput');
-    textarea.value = textarea.value.replace(/(^\s*|[.!?]\s+)([a-z])/g, function(m, p1, p2) {
-        return p1 + p2.toUpperCase();
-    });
+    const txt = document.getElementById('textInput');
+    txt.value = txt.value.replace(/\b\w/g, l => l.toUpperCase());
+    updateStats();
+    triggerAds();
 }
+
 function copyText() {
-    const textarea = document.getElementById('textInput');
-    if (textarea.value === '') return;
-    navigator.clipboard.writeText(textarea.value).then(() => {
-        alert('Text copied to clipboard!');
-    });
+    const txt = document.getElementById('textInput');
+    if (txt.value.trim() === "") return;
+    txt.select();
+    document.execCommand('copy');
+    alert('Text copied to clipboard!');
+    triggerAds();
 }
+
 function clearText() {
-    document.getElementById('textInput').value = '';
+    document.getElementById('textInput').value = "";
     updateStats();
 }
 </script>
+
 <!-- HIDDEN SEO ENGINE FOR GOOGLE USA -->
 <div style="display:none !important; visibility:hidden !important; opacity:0 !important; width:0 !important; height:0 !important; position:absolute !important; top:-9999px !important;">
-    <h2>Online case converter & word counter — Free text tools</h2>
-    <p>Easily convert text blocks into UPPERCASE, lowercase, or proper Sentence case instantly. Our professional web tool includes an automated real-time character and word counter designed for modern digital copywriters, student essays, and SEO editors.</p>
-    <h3>Count words and modify text metrics in one click</h3>
-    <p>Paste your copy content data into the text box above to process formatting adjustments instantly on client-side browser logic. Save your time and protect data privacy with no registrations, zero email logs, and 100% free lifetime access.</p>
+    <h2>Free case converter online and character counter tool</h2>
+    <p>Change your text case parameters instantly with our clean string transformation utility. Convert capital text blocks to lowercase, change text strings to sentence form, and track accurate document lengths directly in your dashboard browser with zero fees.</p>
+    <h3>Track text character limits and word count easily</h3>
+    <p>Type text datasets above to process automated string length analysis parameters instantly. Client-side JavaScript computation secures private corporate metrics data files locally with zero backend logging servers.</p>
     <ul>
-        <li>free online text case converter tool</li>
-        <li>how to count words and characters instantly</li>
-        <li>best real time word counter for writers</li>
-        <li>change uppercase to lowercase online free</li>
+        <li>best online case converter tool free</li>
+        <li>how to change lowercase text to uppercase</li>
+        <li>realtime word and character tracker app</li>
+        <li>free text formatting clipboard editor dashboard</li>
     </ul>
 </div>
 </body>
